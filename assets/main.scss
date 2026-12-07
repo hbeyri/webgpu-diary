@@ -1,0 +1,14 @@
+---
+# Front matter tells Jekyll to process this file.
+---
+
+@import "minima";
+
+.diary-commits { list-style: none; margin-left: 0; }
+.diary-commits li { margin-bottom: .35em; }
+.diary-nav { display: flex; margin-top: 2em; border-top: 1px solid $grey-color-light; padding-top: 1em; }
+.diary-nav .next { margin-left: auto; }
+.diary-month { margin-top: 1.5em; }
+.diary-list { list-style: none; margin-left: 0; }
+.diary-list li { margin-bottom: 1em; }
+.diary-list .post-meta { display: inline-block; min-width: 3.5em; }

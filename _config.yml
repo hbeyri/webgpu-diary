@@ -1,0 +1,31 @@
+title: WebGPU Diary
+description: >-
+  A daily diary of the changes landing in hbeyri/webgpu, a C++20 WebGPU
+  app built on Dawn and Emscripten.
+url: "https://hbeyri.github.io"
+baseurl: "/webgpu-diary"
+
+# The repository the diary follows. Used to build commit and compare links.
+source_repo: hbeyri/webgpu
+
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+permalink: /:year/:month/:day/:title/
+timezone: America/Chicago  # the webgpu commits are made at UTC-6, so a diary day is a day there
+show_excerpts: true
+
+minima:
+  social_links:
+    github: hbeyri
+
+header_pages:
+  - about.md
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

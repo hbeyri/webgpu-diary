@@ -1,0 +1,22 @@
+---
+layout: default
+title: Entries
+---
+<p>{{ site.description }}</p>
+<p>Code: <a href="https://github.com/{{ site.source_repo }}">{{ site.source_repo }}</a> · <a href="{{ "/feed.xml" | relative_url }}">RSS feed</a></p>
+
+{%- assign months = site.posts | group_by_exp: "post", "post.date | date: '%B %Y'" -%}
+{%- for month in months %}
+<h2 class="diary-month">{{ month.name }}</h2>
+<ul class="diary-list">
+  {%- for post in month.items %}
+  <li>
+    <span class="post-meta">{{ post.date | date: "%a %-d" }}</span>
+    <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+    {%- if post.summary %}<br><span>{{ post.summary | escape }}</span>{% endif %}
+  </li>
+  {%- endfor %}
+</ul>
+{%- else %}
+<p>No entries yet.</p>
+{%- endfor %}
